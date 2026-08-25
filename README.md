@@ -1,3 +1,5 @@
+
+
 # Hotelme
 Description
 
@@ -42,6 +44,8 @@ Install the dependencies
 
 # Install the dependencies
 npm install
+
+The `postinstall` script automatically runs `prisma generate`.
 
 Create a .env.local file in the root directory and add the following environment variables
 
